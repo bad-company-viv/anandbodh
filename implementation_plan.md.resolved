@@ -1,0 +1,112 @@
+# Anandbodh.com — Premium Healing Platform Redesign
+
+A ground-up rebuild of the Anandbodh homepage. The current site mixes a landing page, user dashboard, community feed, and program promotions on one screen — causing confusion and a downgraded brand impression. The new design positions Anandbodh as a **premium healing platform** with a clear conversion funnel.
+
+---
+
+## Design System
+
+| Token | Value |
+|---|---|
+| Primary | Deep Forest Green `#2D5016` |
+| Secondary | Warm Beige `#C8A96E` (Gold accent) |
+| Background | Soft Cream `#FAF7F0` |
+| Surface | White `#FFFFFF` |
+| Text dark | `#1A1A1A` |
+| Text muted | `#6B6B5F` |
+| Font | Google Fonts — Cormorant Garamond (headings) + Inter (body) |
+
+> [!NOTE]
+> Rainbow colors are **logo-only**. No rainbow palette used in the UI itself.
+
+---
+
+## Proposed Changes
+
+### Project Structure
+
+Three files in `/Users/viveksuyal/Downloads/antigravity/anandbodh/`:
+
+#### [NEW] [index.html](file:///Users/viveksuyal/Downloads/antigravity/anandbodh/index.html)
+Full homepage with all sections below.
+
+#### [NEW] [styles.css](file:///Users/viveksuyal/Downloads/antigravity/anandbodh/styles.css)
+Premium design system — palette, typography, components, animations.
+
+#### [NEW] [main.js](file:///Users/viveksuyal/Downloads/antigravity/anandbodh/main.js)
+Sticky navbar shadow, smooth scroll, fade-in on scroll animations, mobile menu.
+
+---
+
+### Navbar
+
+```
+[Logo]  Start · Programs · Learn · Community · About     Sign In  [Join →]
+```
+
+- White background, sticky, subtle box-shadow on scroll
+- Logo (existing PNG) on the left
+- Nav links center/right — plain, no icons
+- **"Join"** gold accent pill button (CTA)
+- **"Sign In"** right-aligned small text link
+- Mobile: hamburger collapses to a full-width overlay
+
+---
+
+### Homepage Sections (in order)
+
+| # | Section | Purpose |
+|---|---|---|
+| 1 | **Hero** | Positioning statement + dual CTA |
+| 2 | **What Brings You Here?** | 4 intent cards (entry points by pain) |
+| 3 | **The Anandbodh Method** | 3-step philosophy steps |
+| 4 | **Programs** | 4 featured program cards |
+| 5 | **Community** | Social proof — member count + groups teaser |
+| 6 | **Testimonials** | 3 member quotes with avatar |
+| 7 | **Final CTA** | Full-width banner, gold button |
+| 8 | **Footer** | Links, social, copyright |
+
+#### Hero Section
+- Left column: tagline `Heal Deeply. Live Fully. Age Gracefully.` in Cormorant Garamond serif, large
+- Subheadline body copy
+- Two CTA buttons: `[ Start Your Healing Journey ]` (gold, filled) + `[ Explore Programs ]` (outlined)
+- Right column: generated hero image (calming, real-person meditation photo)
+
+#### Intent Cards
+Four cards labeled:
+1. 🧘 "I want to reduce stress & anxiety"
+2. 🌿 "I'm exploring Ayurveda"
+3. 💤 "I struggle with sleep & energy"
+4. 🧠 "I want structured wellness programs"
+
+Each card → hover lift effect, click goes to relevant section/page.
+
+#### Anandbodh Method (3 Steps)
+1. **Understand** — Science-backed self-assessment
+2. **Practice** — Guided meditation & Ayurveda protocols
+3. **Transform** — Ongoing community & expert support
+
+#### Programs
+Cards for: Dhyan Meditation | Ayurveda Longevity | Thrive@Work | Wake Up Life
+
+#### Testimonials
+3 quote cards with name, location, and 5-star rating.
+
+---
+
+## Verification Plan
+
+### Browser Test (automated via browser subagent)
+After build, open `index.html` in the browser and verify:
+- Navbar is visible and sticky on scroll
+- Hero section headline and both CTAs render correctly
+- All 7 sections are visible without layout breakage
+- Mobile hamburger menu opens and closes
+- Hover effects work on cards
+
+### Manual Verification
+Open `file:///Users/viveksuyal/Downloads/antigravity/anandbodh/index.html` in your browser and:
+1. Scroll through all 7 sections
+2. Resize window to mobile (< 768px) — check hamburger nav
+3. Hover over intent cards and program cards — check lift effect
+4. Click "Join" button — should scroll to bottom CTA or navigate

@@ -1,0 +1,43 @@
+# Anandbodh Homepage — Build & Bug Fix Walkthrough
+
+## What Was Built
+
+The complete Anandbodh.com homepage redesign — a premium healing platform with 8 sections:
+
+| Section | Status |
+|---|---|
+| Sticky Navbar (desktop + mobile hamburger) | ✅ |
+| Hero — tagline, dual CTAs, floating badges, meditating image | ✅ |
+| Intent Cards — 4 cards with hover lift + gold underline | ✅ |
+| Anandbodh Method — 3-step dark green section | ✅ |
+| Programs — 4 cards with color-coded accents | ✅ |
+| Community — stats counter + live groups panel | ✅ |
+| Testimonials — 3 member quote cards | ✅ |
+| Final CTA Banner + Footer | ✅ |
+
+**Design system:** Deep Forest Green `#2D5016` + Warm Beige/Gold `#C8A96E`, Cormorant Garamond (headings), Inter (body), smooth fade-in scroll animations.
+
+---
+
+## Bug Fixed This Session — Repeating Logo
+
+**Problem:** `logo.png` was missing. The original `onerror` inline handler was re-triggering every time the browser repainted, causing `innerHTML +=` to **append the fallback text hundreds of times** across the entire navbar.
+
+![Before — logo bug: text repeating across the full navbar width](/Users/viveksuyal/.gemini/antigravity/brain/720034c1-2920-4506-969d-51bc2bb5d226/hero_section_1771493000614.png)
+
+**Fix applied:**
+- Replaced the buggy `onerror` handler with two static elements: `<img class="nav-logo-img">` (hidden by default) and `<span class="nav-logo-text">` (always visible)
+- Same pattern applied to the footer logo
+- CSS classes `.nav-logo-img`, `.nav-logo-text`, `.nav-logo-sub`, `.footer-logo-img`, `.footer-logo-text` cleanly handle both states
+- When `logo.png` is eventually added, just set `.nav-logo-img { display: block; }` and `.nav-logo-text { display: none; }`
+
+---
+
+## Files
+
+| File | Role |
+|---|---|
+| [index.html](file:///Users/viveksuyal/Downloads/antigravity/anandbodh/index.html) | Full homepage HTML |
+| [styles.css](file:///Users/viveksuyal/Downloads/antigravity/anandbodh/styles.css) | Design system + components |
+| [main.js](file:///Users/viveksuyal/Downloads/antigravity/anandbodh/main.js) | Navbar scroll, animations, stat counter |
+| hero_meditation.png | Hero section image |
