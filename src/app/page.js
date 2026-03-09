@@ -4,6 +4,12 @@ import Image from "next/image";
 import Link from "next/link";
 import Lottie from "lottie-react";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
+import Testimonials from "@/components/Testimonials";
+import Community from "@/components/Community";
+import OutcomesGrid from "@/components/OutcomesGrid";
+import ForumsActivity from "@/components/ForumsActivity";
+import Method from "@/components/Method";
+import StatsBanner from "@/components/StatsBanner";
 
 // ─── LOTTIE JSON URLs (LottieFiles open-source CDN) ─────────────
 // We lazy-load via dynamic import trick using state
@@ -426,6 +432,36 @@ export default function Home() {
             </div>
           </Reveal>
         </section>
+
+        {/* TESTIMONIALS */}
+        <Reveal direction="up">
+          <Testimonials />
+        </Reveal>
+
+        {/* COMMUNITY */}
+        <Reveal direction="up">
+          <Community />
+        </Reveal>
+
+        {/* OUTCOMES GRID */}
+        <Reveal direction="up">
+          <OutcomesGrid />
+        </Reveal>
+
+        {/* FORUMS ACTIVITY */}
+        <Reveal direction="up">
+          <ForumsActivity />
+        </Reveal>
+
+        {/* METHOD */}
+        <Reveal direction="up">
+          <Method />
+        </Reveal>
+
+        {/* STATS BANNER */}
+        <Reveal direction="up">
+          <StatsBanner />
+        </Reveal>
 
         {/* ISSUES IN TISSUES + VIDEO */}
         <section className="tissues-section">
