@@ -46,18 +46,19 @@ export default function Navbar() {
                     </Link>
 
                     <div className="nav-links">
-                        <Link href="#start">Start</Link>
-                        <Link href="#programs">Programs</Link>
-                        <Link href="#community">Community</Link>
-                        <Link href="#about">About</Link>
+                        <Link href="/programs">Programs</Link>
+                        <Link href="/community">Community</Link>
+                        <Link href="/insights">Insights</Link>
+                        <Link href="/about">About</Link>
+                        <Link href="/contact">Contact</Link>
                     </div>
 
                     <div className="nav-right">
-                        <Link href="https://www.anandbodh.com/login" className="nav-signin">
+                        <Link href="/contact" className="nav-signin">
                             Sign In
                         </Link>
                         <Link
-                            href="https://www.anandbodh.com/register"
+                            href="/contact"
                             className="btn btn-primary nav-join desktop-only"
                         >
                             Join →
@@ -78,15 +79,16 @@ export default function Navbar() {
             </div>
 
             <div className={`mobile-menu ${isMenuOpen ? "open" : ""}`} id="mobile-menu">
-                <Link href="#start" onClick={closeMenu}>Start</Link>
-                <Link href="#programs" onClick={closeMenu}>Programs</Link>
-                <Link href="#community" onClick={closeMenu}>Community</Link>
-                <Link href="#about" onClick={closeMenu}>About</Link>
-                <Link href="https://www.anandbodh.com/login" className="mobile-signin" onClick={closeMenu}>
+                <Link href="/programs" onClick={closeMenu}>Programs</Link>
+                <Link href="/community" onClick={closeMenu}>Community</Link>
+                <Link href="/insights" onClick={closeMenu}>Insights</Link>
+                <Link href="/about" onClick={closeMenu}>About</Link>
+                <Link href="/contact" onClick={closeMenu}>Contact</Link>
+                <Link href="/contact" className="mobile-signin" onClick={closeMenu}>
                     Sign In
                 </Link>
                 <Link
-                    href="https://www.anandbodh.com/register"
+                    href="/contact"
                     className="btn btn-primary"
                     onClick={closeMenu}
                 >

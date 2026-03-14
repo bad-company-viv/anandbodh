@@ -57,23 +57,23 @@ function Reveal({ children, delay = 0, className = "", direction = "up" }) {
 // ─── DATA ────────────────────────────────────────────────────────
 const mainNav = [
   { label: "Home", href: "/", icon: "🏠", active: true },
-  { label: "Activity Feed", href: "https://anandbodh.com/news-feed/", icon: "📰" },
-  { label: "Programs", href: "https://anandbodh.com/courses/", icon: "🎓" },
-  { label: "Groups", href: "https://anandbodh.com/groups/", icon: "👥" },
-  { label: "Forums", href: "https://anandbodh.com/forums/", icon: "💬" },
-  { label: "Blog", href: "https://anandbodh.com/blog/", icon: "📝" },
+  { label: "Activity Feed", href: "/insights", icon: "📰" },
+  { label: "Programs", href: "/programs", icon: "🎓" },
+  { label: "Groups", href: "/community", icon: "👥" },
+  { label: "Forums", href: "/community", icon: "💬" },
+  { label: "Blog", href: "/blog", icon: "📝" },
 ];
 
 const personalNav = [
-  { label: "My Dashboard", href: "https://anandbodh.com/dashboard/", icon: "📊" },
-  { label: "My Jagruti Score", href: "https://anandbodh.com/wake-up-score/", icon: "📈" },
+  { label: "My Dashboard", href: "/contact", icon: "📊" },
+  { label: "My Jagruti Score", href: "/programs/wake-up-life", icon: "📈" },
 ];
 
 // Lottie URLs from LottieFiles open CDN
 const navShortcuts = [
   {
     label: "Programs",
-    href: "https://anandbodh.com/courses/",
+    href: "/programs",
     lottieUrl: "https://assets5.lottiefiles.com/packages/lf20_tutvdkg0.json",
     fallback: "🎓",
     color: "#6B9ED2",
@@ -81,7 +81,7 @@ const navShortcuts = [
   },
   {
     label: "Forums",
-    href: "https://anandbodh.com/forums/",
+    href: "/community",
     lottieUrl: "https://assets9.lottiefiles.com/packages/lf20_3uwmd5vi.json",
     fallback: "💬",
     color: "#5DAF8A",
@@ -89,7 +89,7 @@ const navShortcuts = [
   },
   {
     label: "Social Groups",
-    href: "https://anandbodh.com/groups/",
+    href: "/community",
     lottieUrl: "https://assets10.lottiefiles.com/packages/lf20_obhph3t0.json",
     fallback: "👥",
     color: "#E08A8A",
@@ -97,7 +97,7 @@ const navShortcuts = [
   },
   {
     label: "Activity",
-    href: "https://anandbodh.com/news-feed/",
+    href: "/insights",
     lottieUrl: "https://assets3.lottiefiles.com/packages/lf20_qm8eqzse.json",
     fallback: "📊",
     color: "#9B8AC4",
@@ -181,11 +181,11 @@ const activeGroups = [
 ];
 
 const recentPosts = [
-  { title: "Meditation as Medicine: The Science of Stillness", href: "https://anandbodh.com/meditation-as-medicine-the-science-of-stillness/", emoji: "🧘" },
-  { title: "Emotional Detox: Healing Beyond the Physical Body", href: "https://anandbodh.com/emotional-detox-healing-beyond-the-physical-body/", emoji: "💚" },
-  { title: "Living In Tune: How Dosha Balance Creates Life Balances", href: "https://anandbodh.com/living-in-tune-how-dosha-balance-creates-life-balances/", emoji: "☯️" },
-  { title: "When Disease Becomes Cure: A Medical View on Acute Illness", href: "https://anandbodh.com/when-disease-becomes-cure-a-medical-view-on-acute-illness/", emoji: "🩺" },
-  { title: "🌿 Inner Energy, Outer Health: The Secret Path to Healing", href: "https://anandbodh.com/%f0%9f%8c%bf-inner-energy-outer-health-the-secret-path-to-healing/", emoji: "✨" },
+  { title: "Meditation as Medicine: The Science of Stillness", href: "/blog", emoji: "🧘" },
+  { title: "Emotional Detox: Healing Beyond the Physical Body", href: "/blog", emoji: "💚" },
+  { title: "Living In Tune: How Dosha Balance Creates Life Balances", href: "/blog", emoji: "☯️" },
+  { title: "When Disease Becomes Cure: A Medical View on Acute Illness", href: "/blog", emoji: "🩺" },
+  { title: "🌿 Inner Energy, Outer Health: The Secret Path to Healing", href: "/blog", emoji: "✨" },
 ];
 
 // ─── COMPONENT ───────────────────────────────────────────────────
@@ -242,11 +242,11 @@ export default function Home() {
         </nav>
 
         <div className="portal-sidebar-footer">
-          <Link href="https://anandbodh.com/register/" className="portal-btn-full">
+          <Link href="/contact" className="portal-btn-full">
             Join Community
           </Link>
           <div className="portal-auth-links">
-            <Link href="https://anandbodh.com/login/" className="nav-auth">Sign In</Link>
+            <Link href="/contact" className="nav-auth">Sign In</Link>
           </div>
         </div>
       </aside>
@@ -272,7 +272,7 @@ export default function Home() {
                 <p className="hero-brand-evidence">
                   <em>Evidence based</em> tools<br />to <em>reverse lifestyle disorders.</em>
                 </p>
-                <Link href="https://anandbodh.com/soleus-activation-series/" className="hero-cta-btn">
+                <Link href="/programs/soleus-activation" className="hero-cta-btn">
                   Join Soleus Activation ✓
                 </Link>
                 <div className="hero-benefit-chips">
@@ -313,7 +313,7 @@ export default function Home() {
                 <p className="hero-community-sub">
                   🧘‍♀️ Mind + 🏃 Body + 🌿 Spirit = 🌟 The Happy Life, Thriving Together! 🌟
                 </p>
-                <Link href="https://anandbodh.com/anandbodh-the-happy-life-protocol/" className="hero-learn-btn">
+                <Link href="/about" className="hero-learn-btn">
                   Learn More
                 </Link>
               </div>
@@ -361,11 +361,11 @@ export default function Home() {
               ))}
             </div>
             <div className="featured-post-ctas">
-              <Link href="https://anandbodh.com/register/" className="featured-cta-primary">
+              <Link href="/contact" className="featured-cta-primary">
                 Join The Happy Life Community 📣
               </Link>
               <span className="featured-cta-or">Or</span>
-              <Link href="https://anandbodh.com/anandbodh-the-happy-life-protocol/" className="featured-cta-secondary">
+              <Link href="/about" className="featured-cta-secondary">
                 💡 Know What Is ĀnandBodh
               </Link>
             </div>
@@ -426,7 +426,7 @@ export default function Home() {
                 True well-being &amp; happiness comes from nurturing every aspect of yourself.<br />
                 When one thrives, they all thrive!
               </p>
-              <Link href="https://anandbodh.com/anandbodh-the-happy-life-protocol/" className="pillars-learn-btn">
+              <Link href="/about" className="pillars-learn-btn">
                 Learn More
               </Link>
             </div>
@@ -538,10 +538,10 @@ export default function Home() {
               className="login-input"
             />
           </div>
-          <Link href="https://anandbodh.com/login/" className="login-btn">Log In</Link>
+          <Link href="/contact" className="login-btn">Log In</Link>
           <p className="login-register">
             New here?{" "}
-            <Link href="https://anandbodh.com/register/" className="login-register-link">Sign Up</Link>
+            <Link href="/contact" className="login-register-link">Sign Up</Link>
           </p>
         </div>
 
@@ -549,7 +549,7 @@ export default function Home() {
         <div className="widget-card widget-groups">
           <div className="widget-header-row">
             <h4>Groups</h4>
-            <Link href="https://anandbodh.com/groups/" className="widget-see-all">SEE ALL</Link>
+            <Link href="/community" className="widget-see-all">SEE ALL</Link>
           </div>
           <div className="widget-tabs">
             <button className="widget-tab active">ACTIVE</button>
@@ -573,7 +573,7 @@ export default function Home() {
         <div className="widget-card widget-posts">
           <div className="widget-header-row">
             <h4>Recent Posts</h4>
-            <Link href="https://anandbodh.com/blog/" className="widget-see-all">SEE ALL</Link>
+            <Link href="/blog" className="widget-see-all">SEE ALL</Link>
           </div>
           <ul className="posts-list">
             {recentPosts.map((p, i) => (
@@ -596,7 +596,7 @@ export default function Home() {
           </div>
           <h4>Have You Done Your Soleus Today?</h4>
           <p>🔥 Unlock <strong>the Secret</strong> to Boundless <strong>Energy</strong> and Vibrant <strong>Health!</strong></p>
-          <Link href="https://anandbodh.com/soleus-activation-series/" className="soleus-cta-btn">
+          <Link href="/programs/soleus-activation" className="soleus-cta-btn">
             Join Soleus Activation
           </Link>
         </div>

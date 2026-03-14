@@ -72,8 +72,7 @@ export default function SoleusDeepDive() {
                             ))}
                         </div>
                         <Link
-                            href="https://www.anandbodh.com/soleus-activation-series/"
-                            target="_blank"
+                            href="/programs/soleus-activation"
                             className="btn btn-primary"
                             style={{ marginTop: "1.5rem" }}
                             id="soleus-cta-btn"

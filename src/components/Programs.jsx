@@ -66,8 +66,7 @@ export default function Programs() {
                         </p>
                     </div>
                     <Link
-                        href="https://www.anandbodh.com/courses"
-                        target="_blank"
+                        href="/programs"
                         className="btn btn-outline"
                         style={{ whiteSpace: "nowrap" }}
                     >

@@ -115,7 +115,7 @@ export default function ForumsActivity() {
 
                 <div className="forums-cta">
                     <Link
-                        href="https://anandbodh.com/forums/"
+                        href="/community"
                         className="btn btn-outline"
                     >
                         View All Forums →

@@ -17,16 +17,14 @@ export default function FinalCTA() {
                 </p>
                 <div className="final-cta-btns">
                     <Link
-                        href="https://www.anandbodh.com/courses"
-                        target="_blank"
+                        href="/contact"
                         className="btn btn-white"
                         id="cta-start-btn"
                     >
                         Get WakeUp Score FREE →
                     </Link>
                     <Link
-                        href="https://www.anandbodh.com/courses"
-                        target="_blank"
+                        href="/programs"
                         className="btn btn-outline-white"
                         id="cta-explore-btn"
                     >

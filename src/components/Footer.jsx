@@ -78,19 +78,19 @@ export default function Footer() {
                         <h5>Programs</h5>
                         <ul>
                             <li>
-                                <Link href="#">Dhyan Meditation</Link>
+                                <Link href="/programs/soleus-activation">Soleus Activation</Link>
                             </li>
                             <li>
-                                <Link href="#">Ayurveda Longevity</Link>
+                                <Link href="/programs/meditation">Dhyan Meditation</Link>
                             </li>
                             <li>
-                                <Link href="#">Thrive@Work</Link>
+                                <Link href="/programs/ayurveda">Ayurveda Longevity</Link>
                             </li>
                             <li>
-                                <Link href="#">Wake Up Life</Link>
+                                <Link href="/programs/thrive-at-work">Thrive@Work</Link>
                             </li>
                             <li>
-                                <Link href="#">Lifestyle Reversal</Link>
+                                <Link href="/programs/wake-up-life">Wake Up Life</Link>
                             </li>
                         </ul>
                     </div>
@@ -100,19 +100,19 @@ export default function Footer() {
                         <h5>Learn</h5>
                         <ul>
                             <li>
-                                <Link href="#">Blog & Articles</Link>
+                                <Link href="/blog">Blog & Articles</Link>
                             </li>
                             <li>
-                                <Link href="#">Expert Talks</Link>
+                                <Link href="/research">Research & Science</Link>
                             </li>
                             <li>
-                                <Link href="#">The Anandbodh Method</Link>
+                                <Link href="/experts">Our Experts</Link>
                             </li>
                             <li>
-                                <Link href="#">Free Resources</Link>
+                                <Link href="/faq">FAQ</Link>
                             </li>
                             <li>
-                                <Link href="#">Research & Science</Link>
+                                <Link href="/testimonials">Testimonials</Link>
                             </li>
                         </ul>
                     </div>
@@ -122,19 +122,19 @@ export default function Footer() {
                         <h5>Company</h5>
                         <ul>
                             <li>
-                                <Link href="#">About Us</Link>
+                                <Link href="/about">About Us</Link>
                             </li>
                             <li>
-                                <Link href="#">Our Experts</Link>
+                                <Link href="/about">Our Experts</Link>
                             </li>
                             <li>
-                                <Link href="#">Community</Link>
+                                <Link href="/community">Community</Link>
                             </li>
                             <li>
-                                <Link href="#">Contact</Link>
+                                <Link href="/contact">Contact</Link>
                             </li>
                             <li>
-                                <Link href="#">Privacy Policy</Link>
+                                <Link href="/privacy">Privacy Policy</Link>
                             </li>
                         </ul>
                     </div>
@@ -146,11 +146,11 @@ export default function Footer() {
                         Your Healthspan, With Increasing Your Lifespan.
                     </p>
                     <div className="footer-bottom-links">
-                        <Link href="https://www.anandbodh.com" target="_blank">
-                            Visit Anandbodh.com
+                        <Link href="/">
+                            Home
                         </Link>
-                        <Link href="#">Privacy Policy</Link>
-                        <Link href="#">Terms of Service</Link>
+                        <Link href="/privacy">Privacy Policy</Link>
+                        <Link href="/terms">Terms of Service</Link>
                     </div>
                 </div>
             </div>
