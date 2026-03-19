@@ -1,13 +1,22 @@
+"use client";
+
+import { useState } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FinalCTA from "@/components/FinalCTA";
-
-export const metadata = {
-  title: "FAQ | Anandbodh™ – Frequently Asked Questions",
-  description: "Find answers to common questions about our wellness programs, methodology, and community.",
-};
+import Link from "next/link";
 
 export default function FAQPage() {
+  const [openItems, setOpenItems] = useState({});
+
+  const toggleItem = (sectionIndex, itemIndex) => {
+    const key = `${sectionIndex}-${itemIndex}`;
+    setOpenItems(prev => ({
+      ...prev,
+      [key]: !prev[key]
+    }));
+  };
+
   const faqs = [
     {
       category: "Getting Started",
@@ -129,14 +138,31 @@ export default function FAQPage() {
             <div className="faq-container">
               {faqs.map((section, sectionIndex) => (
                 <div key={sectionIndex} className="faq-section">
-                  <h2>{section.category}</h2>
+                  <h2 className="faq-category-title">{section.category}</h2>
                   <div className="faq-items">
-                    {section.questions.map((item, itemIndex) => (
-                      <details key={itemIndex} className="faq-item">
-                        <summary>{item.q}</summary>
-                        <p>{item.a}</p>
-                      </details>
-                    ))}
+                    {section.questions.map((item, itemIndex) => {
+                      const key = `${sectionIndex}-${itemIndex}`;
+                      const isOpen = openItems[key];
+                      
+                      return (
+                        <div 
+                          key={itemIndex} 
+                          className={`faq-item ${isOpen ? 'faq-item-open' : ''}`}
+                        >
+                          <button
+                            className="faq-question"
+                            onClick={() => toggleItem(sectionIndex, itemIndex)}
+                            aria-expanded={isOpen}
+                          >
+                            <span>{item.q}</span>
+                            <span className="faq-icon">{isOpen ? '−' : '+'}</span>
+                          </button>
+                          <div className={`faq-answer ${isOpen ? 'faq-answer-open' : ''}`}>
+                            <p>{item.a}</p>
+                          </div>
+                        </div>
+                      );
+                    })}
                   </div>
                 </div>
               ))}
@@ -149,7 +175,7 @@ export default function FAQPage() {
             <div className="faq-cta">
               <h2>Still have questions?</h2>
               <p>Our support team is here to help. Reach out anytime.</p>
-              <a href="/contact" className="btn btn-primary">Contact Us</a>
+              <Link href="/contact" className="btn btn-primary">Contact Us</Link>
             </div>
           </div>
         </section>
