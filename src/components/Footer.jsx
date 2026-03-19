@@ -125,16 +125,16 @@ export default function Footer() {
                                 <Link href="/about">About Us</Link>
                             </li>
                             <li>
-                                <Link href="/about">Our Experts</Link>
+                                <Link href="/experts">Our Experts</Link>
                             </li>
                             <li>
                                 <Link href="/community">Community</Link>
                             </li>
                             <li>
-                                <Link href="/contact">Contact</Link>
+                                <Link href="/pricing">Pricing</Link>
                             </li>
                             <li>
-                                <Link href="/privacy">Privacy Policy</Link>
+                                <Link href="/contact">Contact</Link>
                             </li>
                         </ul>
                     </div>

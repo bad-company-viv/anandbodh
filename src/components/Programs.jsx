@@ -19,7 +19,7 @@ export default function Programs() {
             ),
             duration: "41 Sessions",
             price: "$100 · Free Trial",
-            link: "https://www.anandbodh.com/soleus-activation-series/",
+            link: "/programs/soleus-activation",
         },
         {
             accent: "var(--gold)",
@@ -41,7 +41,7 @@ export default function Programs() {
             ),
             duration: "9 Sessions",
             price: "$100",
-            link: "https://www.anandbodh.com/7-habits-commitment/",
+            link: "/programs/wake-up-life",
         },
     ];
 
@@ -102,7 +102,6 @@ export default function Programs() {
                                     </div>
                                     <Link
                                         href={program.link}
-                                        target="_blank"
                                         className="program-link"
                                     >
                                         Enroll →

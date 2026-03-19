@@ -6,19 +6,19 @@ export default function FeaturedInsights() {
             tag: "🧠 Mental Wellness",
             title: "Meditation as Medicine: The Science of Stillness",
             desc: "How regular meditation creates measurable changes in brain structure, cortisol levels, and immune response — backed by decades of clinical research.",
-            link: "https://anandbodh.com/meditation-as-medicine-the-science-of-stillness/",
+            link: "/blog",
         },
         {
             tag: "💗 Metabolic Health",
             title: "The Science of Stress: How Chronic Stress Alters Brain and Body",
             desc: "Chronic stress rewires the brain, disrupts hormones, and directly causes lifestyle disorders. Understanding this is the first step to reversal.",
-            link: "https://anandbodh.com/the-science-of-stress-how-chronic-stress-alters-brain-and-body/",
+            link: "/blog",
         },
         {
             tag: "🌿 Ayurveda",
             title: "Living In Tune: How Dosha Balance Creates Life Balance",
             desc: "Each person has a unique constitutional blueprint (Prakriti). When your dosha is in balance, disease cannot take root — and vitality becomes your natural state.",
-            link: "https://anandbodh.com/living-in-tune-how-dosha-balance-creates-life-balances/",
+            link: "/blog",
         },
     ];
 
@@ -50,7 +50,6 @@ export default function FeaturedInsights() {
                             <p>{article.desc}</p>
                             <Link
                                 href={article.link}
-                                target="_blank"
                                 className="insight-link"
                             >
                                 Read Article →
